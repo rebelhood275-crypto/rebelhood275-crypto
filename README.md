@@ -1,3 +1,23 @@
 # 🤖 My WhatsApp Bot
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/demo/?center=true&vCenter=true&width=600&lines=%F0%9F%A4%96+My+WhatsApp+Bot;%E2%9A%A1+Fast+%26+Powerful;%F0%9F%9B%A0%EF%B8%8F+Built+with+JavaScript;%F0%9F%9A%80+WhatsApp+Automation;%E2%9D%A4%EF%B8%8F+Made+with+Love)](https://readme-typing-svg.demolab.com/)
+👋 **Welcome to my WhatsApp Bot!**
+
+⚡ A powerful and simple WhatsApp automation project built with JavaScript.
+
+## ✨ Features
+
+- 🤖 WhatsApp automation
+- ⚡ Fast and lightweight
+- 🛠️ JavaScript based
+- 🔧 Easy to customize
+- ❤️ Made with passion
+
+## 🚀 About
+
+This project is created for learning, experimentation, and WhatsApp automation.
+
+## 📦 Installation
+
+```bash
+git clone https://github.com/rebelhood275-crypto/rebelhood275-crypto.git
+cd rebelhood275-crypto
